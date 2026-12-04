@@ -1,5 +1,11 @@
 # Event Ticket Booking
 
+[**Coba demo di GitHub Pages**](https://irfanjamalp.github.io/Event-Ticket-Booking/)
+
+Demo portofolio mencakup katalog, keranjang, riwayat pesanan, dan simulasi pembayaran. Demo menggunakan data fiktif dan menyimpan pesanan serta stok contoh di browser. Kode demo ada di [docs/index.html](docs/index.html).
+
+## Versi PHP dan PostgreSQL
+
 PHP ticket-booking application backed by Neon PostgreSQL.
 
 ## Requirements
